@@ -35,7 +35,7 @@ class MainActivity : AppCompatActivity() {
         emptyView = findViewById(R.id.empty_view)
         galleryGrid.layoutManager = GridLayoutManager(this, 3)
 
-        val permission = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+        val permission = if (Build.VERSION.SDK_INT >= 33) {
             Manifest.permission.READ_MEDIA_IMAGES
         } else {
             Manifest.permission.READ_EXTERNAL_STORAGE

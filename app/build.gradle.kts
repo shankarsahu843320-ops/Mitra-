@@ -5,12 +5,12 @@ plugins {
 
 android {
     namespace = "com.mitra.gallery"
-    compileSdk = 35
+    compileSdk = 23
 
     defaultConfig {
         applicationId = "com.mitra.gallery"
         minSdk = 24
-        targetSdk = 35
+        targetSdk = 28
         versionCode = 1
         versionName = "1.0.0"
     }
